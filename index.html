@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bocetos Karent Fitness</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: sans-serif;
+            background-color: #f4f4f5;
+        }
+        .header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #18181b;
+            padding: 15px;
+            gap: 20px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .header span {
+            color: #fff;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-right: 20px;
+        }
+        .switcher {
+            display: flex;
+            gap: 10px;
+        }
+        .switcher button {
+            padding: 10px 24px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            background-color: #3f3f46;
+            color: #e4e4e7;
+            transition: all 0.2s ease;
+        }
+        .switcher button:hover {
+            background-color: #52525b;
+        }
+        .switcher button.active {
+            background-color: #3b82f6;
+            color: white;
+            border-color: #60a5fa;
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+        }
+        .frame-container {
+            width: 100%;
+            height: calc(100% - 70px);
+            display: flex;
+            background-color: #e5e5e5;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <span>Bocetos Karent Fitness</span>
+        <div class="switcher">
+            <button onclick="loadExample(1, this)" class="active">Ejemplo 1</button>
+            <button onclick="loadExample(2, this)">Ejemplo 2</button>
+            <button onclick="loadExample(3, this)">Ejemplo 3</button>
+        </div>
+    </div>
+    
+    <div class="frame-container">
+        <iframe id="preview-frame" src="1/karen_fitness_home_silk_style/code.html"></iframe>
+    </div>
+
+    <script>
+        function loadExample(num, btn) {
+            document.querySelectorAll('.switcher button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            let src = '';
+            if (num === 1) {
+                src = '1/karen_fitness_home_silk_style/code.html';
+            } else if (num === 2) {
+                src = '2/stitch_karen_fitness_store/code.html';
+            } else if (num === 3) {
+                src = '3/stitch_karen_fitness_store/karen_fitness_home_silk_dark/code.html';
+            }
+            document.getElementById('preview-frame').src = src;
+        }
+    </script>
+</body>
+</html>

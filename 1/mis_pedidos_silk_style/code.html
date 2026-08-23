@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Karent Fitness - Orders</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "tertiary-fixed-dim": "#c4b5fd",
+                "secondary-fixed": "#d8dae6",
+                "surface-container-high": "#dcdee4",
+                "on-error-container": "#991b1b",
+                "inverse-surface": "#2e3040",
+                "primary": "#6366f1",
+                "surface-container-low": "#e5e7ed",
+                "secondary-container": "#d8dae6",
+                "on-tertiary-container": "#3b1f63",
+                "on-secondary": "#ffffff",
+                "on-tertiary": "#ffffff",
+                "primary-container": "#818cf8",
+                "background": "#e8eaf0",
+                "inverse-on-surface": "#e8eaf0",
+                "surface-dim": "#d4d6dc",
+                "on-tertiary-fixed-variant": "#5b21b6",
+                "on-secondary-container": "#585a68",
+                "error-container": "#fee2e2",
+                "on-secondary-fixed": "#1a1b26",
+                "on-secondary-fixed-variant": "#404252",
+                "inverse-primary": "#a5b4fc",
+                "on-primary": "#ffffff",
+                "on-surface-variant": "#585a68",
+                "secondary": "#6c6e7e",
+                "on-background": "#2e3040",
+                "on-surface": "#2e3040",
+                "primary-fixed-dim": "#a5b4fc",
+                "secondary-fixed-dim": "#b8baca",
+                "surface-container": "#e2e4ea",
+                "surface-bright": "#edeef4",
+                "outline": "#8a8c9a",
+                "surface-tint": "#6366f1",
+                "on-error": "#ffffff",
+                "tertiary": "#7c3aed",
+                "surface-container-lowest": "#f0f2f8",
+                "on-primary-fixed": "#1e1b4b",
+                "tertiary-fixed": "#ede9fe",
+                "on-primary-container": "#e0e2ff",
+                "error": "#dc2626",
+                "tertiary-container": "#a78bfa",
+                "outline-variant": "#d0d2dc",
+                "on-primary-fixed-variant": "#4338ca",
+                "surface-variant": "#dcdee4",
+                "on-tertiary-fixed": "#2e1065",
+                "surface-container-highest": "#d6d8de",
+                "primary-fixed": "#e0e2ff",
+                "surface": "#e8eaf0"
+        },
+        "borderRadius": {
+                "DEFAULT": "0.5rem",
+                "lg": "1rem",
+                "xl": "1.5rem",
+                "full": "9999px"
+        },
+        "spacing": {
+            "margin-desktop": "64px",
+            "unit": "8px",
+            "gutter": "24px",
+            "section-gap": "120px",
+            "container-max": "1280px",
+            "margin-mobile": "16px"
+        },
+        "fontFamily": {
+                "headline": [
+                        "Plus Jakarta Sans"
+                ],
+                "display": [
+                        "Plus Jakarta Sans"
+                ],
+                "body": [
+                        "Plus Jakarta Sans"
+                ],
+                "label": [
+                        "Plus Jakarta Sans"
+                ]
+        },
+        "fontSize": {
+            "headline-xxl": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["32px", { "lineHeight": "38px", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+        }
+},
+    },
+  }
+</script>
+<style>
+        body {
+            background-color: #e8eaf0;
+            color: #2e3040;
+        }
+        
+        .neumorphic-pressed {
+            box-shadow: inset 4px 4px 8px rgba(166, 171, 189, 0.5), inset -4px -4px 8px rgba(255, 255, 255, 0.8);
+            background-color: #e8eaf0;
+        }
+        .neumorphic-flat {
+            box-shadow: 6px 6px 12px rgba(166, 171, 189, 0.4), -6px -6px 12px rgba(255, 255, 255, 0.9);
+            background-color: #e8eaf0;
+        }
+        .neumorphic-convex {
+            background: linear-gradient(145deg, #f8f9fc, #d1d4e0);
+            box-shadow: 6px 6px 12px rgba(166, 171, 189, 0.4), -6px -6px 12px rgba(255, 255, 255, 0.9);
+        }
+        
+        .pb-safe {
+            padding-bottom: env(safe-area-inset-bottom);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body text-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface/80 text-primary font-headline-lg-mobile text-headline-lg-mobile docked full-width top-0 sticky backdrop-blur-md border-b border-outline-variant/30 flex justify-between items-center px-4 md:px-8 h-16 w-full z-50">
+<div class="flex items-center gap-4">
+  <button class="md:hidden text-on-surface-variant hover:text-primary transition-colors duration-300 active:opacity-80 active:scale-95 transition-all">
+    <span class="material-symbols-outlined" data-icon="menu">menu</span>
+  </button>
+  <div class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter text-primary">
+              KARENT FITNESS
+  </div>
+</div>
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-8 font-label-sm uppercase tracking-widest text-sm text-on-surface-variant">
+    <a href="../karen_fitness_home_silk_style/code.html" class="hover:text-primary transition-colors">Home</a>
+    <a href="../cat_logo_de_productos_silk_style/code.html" class="hover:text-primary transition-colors">Artículos</a>
+    <a href="../mis_pedidos_silk_style/code.html" class="hover:text-primary transition-colors">Orders</a>
+    <a href="../novedades_y_contacto_silk_style/code.html" class="hover:text-primary transition-colors">News & Contact</a>
+</nav>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-300 active:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-12 flex flex-col gap-section-gap">
+<!-- Orders Section -->
+<section class="flex flex-col gap-8 w-full">
+<div class="flex flex-col gap-2">
+<h1 class="font-headline text-headline-lg text-on-surface">Your Orders</h1>
+<p class="font-body text-body-lg text-on-surface-variant">Review your active and past purchases.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Active Order Card -->
+<div class="neumorphic-flat p-6 rounded-xl flex flex-col gap-6">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<span class="font-label text-label-sm text-on-surface-variant">ORDER #KF-8924</span>
+<span class="font-body text-body-md text-on-surface font-semibold">Oct 24, 2023</span>
+</div>
+<span class="text-primary px-3 py-1 rounded-full font-label text-label-sm uppercase tracking-wider neumorphic-pressed">Procesando</span>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant/30">
+<div class="bg-cover bg-center w-20 h-20 rounded-xl shrink-0 shadow-inner" data-alt="A highly detailed close-up of a premium, black textured whey protein tub with minimalist gold foil lettering. The lighting is dramatic and cinematic, highlighting the matte finish of the container against a dark, moody background. Professional fitness supplement photography aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDcoewe1YLhDYusvDpmun9FY4ZTyj1Ov86tRETxRhgulCBx8hiW2L75JJuYkHVL4mlbctpIieWmYNHphJWBqlC6pa-OQn0ItTe2xQKyDxl9HoZdAmEnvHhz8jNItIu4Oo6VUrU_5d1s_UVNDok-Nz6WvUqDKCnfRfxqvamYgqCHQbpLLTyMzop0AGUm_ZWGdrq5qNz5T02Ey4hxoFrw5UU-V6aly4Z-lzA92ohxo5iEn2FbSK4puw0p')"></div>
+<div class="flex flex-col gap-1 flex-grow">
+<span class="font-body text-body-lg text-on-surface font-semibold">Gold Standard Whey</span>
+<span class="font-label text-label-sm text-on-surface-variant">Qty: 2</span>
+</div>
+<span class="font-label text-label-sm text-primary font-bold">$89.99</span>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/30">
+<span class="font-body text-body-md text-on-surface-variant font-semibold">Total</span>
+<span class="font-label text-label-sm text-primary text-lg font-bold">$179.98</span>
+</div>
+</div>
+<!-- Past Order Card -->
+<div class="neumorphic-pressed p-6 rounded-xl flex flex-col gap-6">
+<div class="flex justify-between items-start">
+<div class="flex flex-col gap-1">
+<span class="font-label text-label-sm text-on-surface-variant">ORDER #KF-7102</span>
+<span class="font-body text-body-md text-on-surface font-semibold">Sep 12, 2023</span>
+</div>
+<span class="text-on-surface-variant px-3 py-1 rounded-full font-label text-label-sm uppercase tracking-wider neumorphic-flat">Entregado</span>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant/30">
+<div class="bg-cover bg-center w-20 h-20 rounded-xl shrink-0 opacity-80" data-alt="A sleek, matte black pre-workout supplement container resting on a dark slate surface. Subtle gold dust accents are scattered around the base. The lighting is low-key, creating a moody, high-end fitness vibe. Shallow depth of field focusing on the brand logo." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDInhCDLj3-BTs95PAjuzF_w2REKCGYVUjZcpUnLB0UQ0d5o8Tz1KL9yN_QBtbxIHKxmkdYaNYU0vJiMsirlEcCGjx-4xG8HQj1jv1aZnbWDshmQLHwO0G5XqVP61cGhesu19xs3BlTo6YciFJg_6oc607at9KMqwTMVyGpOZC4HbrR-b4da9R0P8yfweWtwHt-TfAU_T-P0ygni2HHS1nwyj_AnDvFRQDGgZ73QjzCJ2HvQFIBF9ge')"></div>
+<div class="flex flex-col gap-1 flex-grow">
+<span class="font-body text-body-lg text-on-surface font-semibold opacity-90">Ignite Pre-Workout</span>
+<span class="font-label text-label-sm text-on-surface-variant">Qty: 1</span>
+</div>
+<span class="font-label text-label-sm text-on-surface-variant font-bold">$45.00</span>
+</div>
+<div class="flex justify-between items-center pt-4 border-t border-outline-variant/30">
+<span class="font-body text-body-md text-on-surface-variant font-semibold">Total</span>
+<span class="font-label text-label-sm text-on-surface-variant text-lg font-bold">$45.00</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Support CTA Section -->
+<section class="neumorphic-flat p-8 md:p-12 rounded-xl flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left relative overflow-hidden">
+<div class="flex flex-col gap-4 z-10">
+<h2 class="font-headline text-headline-lg text-on-surface">Need Assistance?</h2>
+<p class="font-body text-body-lg text-on-surface-variant max-w-md">If you have any issues with your recent orders or need tracking information, our concierge support team is ready to help.</p>
+</div>
+<button class="z-10 text-primary font-label text-label-sm uppercase tracking-widest py-4 px-8 rounded-xl flex items-center gap-2 neumorphic-convex active:neumorphic-pressed transition-all duration-300 font-bold">
+<span class="material-symbols-outlined text-primary">support_agent</span>
+                Contact Support
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface text-primary font-body text-body-md mt-section-gap w-full flex flex-col gap-8 px-margin-mobile py-12 items-center text-center shadow-[0_-4px_16px_rgba(166,171,189,0.2)]">
+<div class="text-headline-lg-mobile font-headline text-on-surface flex items-center gap-2">
+<img alt="Karent Fitness Logo" class="h-10 object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTm_fEW645k2z20mWVm6xCuDeY0VNQuSks3h9H1NIdmW9iVJd6a8QRYIj_0CFJZ2CIy2gPsxB9NOjEXuhaO5jJSAXmq6JF-wkG7bBNroQbZTxhinVQ3gMrV78-7D0t3emQFw3n9hShGgVl0WKeRsJYN0AdoBTqlrTGy4pK5EOWR8uRj5lKGb19XFmUXICXPJyekBoxVY5djIZKTY5ejOn-2l7No2AqHg92L3_LRs2hpWcmBGzePvzA"/>
+  KARENT FITNESS
+</div>
+<div class="flex gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-semibold" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-semibold" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-300 font-semibold" href="#">Shipping Info</a>
+</div>
+<div class="text-on-surface-variant mt-4">© 2024 KARENT FITNESS. LUXURY PERFORMANCE.</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="bg-surface text-on-surface-variant font-label text-label-sm fixed bottom-0 w-full z-50 shadow-[0_-8px_24px_rgba(166,171,189,0.3)] flex justify-around items-center h-20 px-2 pb-safe md:hidden">
+<a class="flex flex-col items-center justify-center p-2 rounded-xl active:neumorphic-pressed transition-all tap-highlight-none w-16" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-semibold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center p-2 rounded-xl active:neumorphic-pressed transition-all tap-highlight-none w-16" href="#">
+<span class="material-symbols-outlined mb-1">fitness_center</span>
+<span class="font-semibold">Artículos</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary p-2 rounded-xl neumorphic-pressed transition-all tap-highlight-none w-16" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+<span class="font-bold">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center p-2 rounded-xl active:neumorphic-pressed transition-all tap-highlight-none w-16" href="#">
+<span class="material-symbols-outlined mb-1">newspaper</span>
+<span class="font-semibold">News</span>
+</a>
+<a class="flex flex-col items-center justify-center p-2 rounded-xl active:neumorphic-pressed transition-all tap-highlight-none w-16" href="#">
+<span class="material-symbols-outlined mb-1">support_agent</span>
+<span class="font-semibold">Contact</span>
+</a>
+</nav>
+</body></html>

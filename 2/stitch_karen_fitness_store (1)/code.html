@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Artículos Catalog - KARENT FITNESS</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700;800&amp;family=JetBrains+Mono:wght@500&amp;family=Manrope:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#e5e2e1",
+                        "on-primary-fixed": "#241a00",
+                        "tertiary-container": "#b4b2b2",
+                        "primary-fixed-dim": "#e9c349",
+                        "surface-bright": "#3a3939",
+                        "on-tertiary-container": "#454545",
+                        "on-secondary-container": "#b7b5b4",
+                        "error-container": "#93000a",
+                        "surface-variant": "#353534",
+                        "on-tertiary": "#303030",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-error": "#690005",
+                        "on-error-container": "#ffdad6",
+                        "on-surface-variant": "#d0c5af",
+                        "tertiary-fixed-dim": "#c8c6c6",
+                        "inverse-primary": "#735c00",
+                        "background": "#131313",
+                        "secondary": "#c8c6c5",
+                        "surface": "#131313",
+                        "outline": "#99907c",
+                        "error": "#ffb4ab",
+                        "on-secondary": "#313030",
+                        "surface-container-lowest": "#0e0e0e",
+                        "surface-dim": "#131313",
+                        "tertiary": "#d0cdcd",
+                        "primary": "#f2ca50",
+                        "surface-tint": "#e9c349",
+                        "on-background": "#e5e2e1",
+                        "secondary-container": "#474746",
+                        "tertiary-fixed": "#e4e2e1",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "surface-container-high": "#2a2a2a",
+                        "surface-container-highest": "#353534",
+                        "inverse-on-surface": "#313030",
+                        "surface-container-low": "#1c1b1b",
+                        "primary-fixed": "#ffe088",
+                        "on-tertiary-fixed": "#1b1c1c",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "primary-container": "#d4af37",
+                        "outline-variant": "#4d4635",
+                        "inverse-surface": "#e5e2e1",
+                        "on-primary": "#3c2f00",
+                        "surface-container": "#201f1f",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-primary-container": "#554300",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "secondary-fixed": "#e5e2e1"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "gutter": "24px",
+                        "section-gap": "120px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-xxl": ["Hanken Grotesk"],
+                        "label-sm": ["JetBrains Mono"],
+                        "headline-lg-mobile": ["Hanken Grotesk"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "headline-xxl": ["64px", { "lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "38px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+                    },
+                    "boxShadow": {
+                        'gold-glow': '0px 8px 24px rgba(212, 175, 55, 0.15)',
+                    }
+                },
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased min-h-screen flex flex-col font-body-md">
+<!-- TopAppBar -->
+<header class="bg-surface-container/90 dark:bg-surface-container/90 docked full-width top-0 sticky backdrop-blur-md shadow-sm border-b border-outline-variant flex justify-between items-center px-4 h-16 w-full z-50">
+<button aria-label="Menu" class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 active:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile tracking-tighter text-primary dark:text-primary-fixed-dim">KARENT FITNESS</h1>
+<button aria-label="Cart" class="text-on-surface-variant dark:text-on-surface-variant hover:text-primary transition-colors duration-300 active:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined text-2xl">shopping_bag</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-8 pb-32 md:pb-8">
+<!-- Header & Filters -->
+<div class="mb-12">
+<h2 class="font-headline-lg text-headline-lg mb-6">Equipment &amp; Nutrition</h2>
+<div class="flex gap-4 overflow-x-auto hide-scrollbar pb-4">
+<button class="px-6 py-2 rounded-full border border-primary text-background bg-primary font-label-sm text-label-sm whitespace-nowrap transition-colors">Todos</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-label-sm text-label-sm whitespace-nowrap transition-colors">Suplementos</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-label-sm text-label-sm whitespace-nowrap transition-colors">Ropa</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface hover:border-primary hover:text-primary font-label-sm text-label-sm whitespace-nowrap transition-colors">Planes</button>
+</div>
+</div>
+<!-- Artículo Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-gutter">
+<!-- Artículo Card 1 -->
+<article class="bg-surface-container-low border border-[#2D2D2D] rounded-lg overflow-hidden group">
+<div class="aspect-[4/5] relative overflow-hidden bg-surface-container">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" data-alt="A sleek black tub of premium whey protein isolate resting on a dark metallic surface. Dramatic, moody lighting with a subtle gold rim light outlining the container. High-end luxury fitness aesthetic, sharp focus, cinematic framing. Deep black background." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA6WCxoznctxZEUtaB2609lckTvzxr2O5uAGwtz89LksT_d9Y9ISb4HxmIJ3EyfBTmhi9zZ9b0cGZO12pCpBdA865EDZ1QtGDoa2at-6sAnioVqO-oqYamNc3nWQM3h93JZFpzVZIpUo98L91b2YVNcXKpyCfm0dVlcsVElCcOhnT2hf7xRwyWDYONGzfVjjcDu4CUV5tChsEhYQUyJOJbc_8yVJUizqu0fbUr2scdq8WHuz6bdhG1R')"></div>
+</div>
+<div class="p-6">
+<p class="font-label-sm text-label-sm text-primary mb-2">SUPLEMENTOS</p>
+<h3 class="font-body-lg text-body-lg text-on-surface font-bold mb-4">Elite Whey Isolate</h3>
+<div class="flex items-center justify-between mt-auto">
+<p class="font-label-sm text-label-sm text-primary-fixed-dim text-lg">$89.99</p>
+<button class="bg-primary text-on-primary-fixed font-bold py-2 px-6 rounded shadow-gold-glow hover:bg-primary-fixed transition-colors text-sm uppercase tracking-wider">Comprar</button>
+</div>
+</div>
+</article>
+<!-- Artículo Card 2 -->
+<article class="bg-surface-container-low border border-[#2D2D2D] rounded-lg overflow-hidden group">
+<div class="aspect-[4/5] relative overflow-hidden bg-surface-container">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" data-alt="A minimalist black sports bra and leggings set neatly folded on a dark slate background. Elegant, soft directional lighting highlighting the premium fabric texture. Luxury athletic wear style, deep charcoal tones with subtle gold stitching details." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCgZzX3KvPo2xK1jjp1xuITSIqVHzrXgN5NAhGVhl0YYJz5o9bO66Ehgc5fbPF7xrqJup5qccLwsDft1f1pKmhlO3Yx1Zegc379VCbxY_335RBu0kuuuSHHxQRbkOXSjTe1EMPCP74cl6tFA8TeCtNqcRJrdNRqmqzrZ58ZKefGM3sWvIPv6k2itP_YXRGNhGmZ99WH3Qu5kaoRFuJy2s0U9kXS9EkbmzFTXRe-r2McTxFvTOAmq6r3')"></div>
+</div>
+<div class="p-6">
+<p class="font-label-sm text-label-sm text-primary mb-2">ROPA</p>
+<h3 class="font-body-lg text-body-lg text-on-surface font-bold mb-4">Onyx Compression Set</h3>
+<div class="flex items-center justify-between mt-auto">
+<p class="font-label-sm text-label-sm text-primary-fixed-dim text-lg">$120.00</p>
+<button class="bg-primary text-on-primary-fixed font-bold py-2 px-6 rounded shadow-gold-glow hover:bg-primary-fixed transition-colors text-sm uppercase tracking-wider">Comprar</button>
+</div>
+</div>
+</article>
+<!-- Artículo Card 3 -->
+<article class="bg-surface-container-low border border-[#2D2D2D] rounded-lg overflow-hidden group">
+<div class="aspect-[4/5] relative overflow-hidden bg-surface-container">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" data-alt="A heavy-duty black kettlebell resting on a rubber gym floor. Intense spotlighting creating sharp shadows and highlighting the matte black finish and a subtle gold engraved logo. Premium strength training equipment, gritty yet luxurious atmosphere." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAnlAuOpkKCc6HYfJXy7pH-Va8l7XxPj2dcqhFrm_zpyx8e-NbBCf_5Zsedhikb5KL2W2t6c0YYSP4DPdCE0tz4HrPUWPLHJun9CCBgYGo-XD0C8YlZncs7mZQ8crFs4CiCngC26NeTWN9TXlScaZD5cdHaP4--SzZnOCfolst-nHCALB7VY87n8IHOrt2Phq6RIQuMTtWyBzYlGq51xmKgpp25Ox3hJVfjMIU6lgkMNKvJj3FGJypD')"></div>
+</div>
+<div class="p-6">
+<p class="font-label-sm text-label-sm text-primary mb-2">EQUIPMENT</p>
+<h3 class="font-body-lg text-body-lg text-on-surface font-bold mb-4">Pro-Grade Kettlebell 24kg</h3>
+<div class="flex items-center justify-between mt-auto">
+<p class="font-label-sm text-label-sm text-primary-fixed-dim text-lg">$145.00</p>
+<button class="bg-primary text-on-primary-fixed font-bold py-2 px-6 rounded shadow-gold-glow hover:bg-primary-fixed transition-colors text-sm uppercase tracking-wider">Comprar</button>
+</div>
+</div>
+</article>
+<!-- Artículo Card 4 -->
+<article class="bg-surface-container-low border border-[#2D2D2D] rounded-lg overflow-hidden group">
+<div class="aspect-[4/5] relative overflow-hidden bg-surface-container">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full group-hover:scale-105 transition-transform duration-500" data-alt="A sleek digital tablet displaying a workout plan interface on a dark wooden table. Ambient dark lighting with the screen glow illuminating the scene. High-end digital fitness program presentation, clean lines, minimalist luxury aesthetic." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAxb3O_-pWI5RTJKA5aFxi7kOB3yY3zWFux1VfAWHULB9zRJH6Ra2jWaq7lxCyT8kqWA1vthhbLRQ3Vyzs5JdxLNzylqW3dMY3OJFn1zw8NwupWDCpfjf_YHyJb9W3PVACvM-t6qoJ6mDXUIviDW9aqFb-eM-dpaYXGrL75vHnZQ3fQH6vJQ7mrVRchH1-NjM_rjJwpozM3Uo9OunuJ4icBpqyWUiLP97CKg2dEDL-ss_Ucb-nw3pog')"></div>
+</div>
+<div class="p-6">
+<p class="font-label-sm text-label-sm text-primary mb-2">PLANES</p>
+<h3 class="font-body-lg text-body-lg text-on-surface font-bold mb-4">Hypertrophy Masterclass</h3>
+<div class="flex items-center justify-between mt-auto">
+<p class="font-label-sm text-label-sm text-primary-fixed-dim text-lg">$49.99</p>
+<button class="bg-primary text-on-primary-fixed font-bold py-2 px-6 rounded shadow-gold-glow hover:bg-primary-fixed transition-colors text-sm uppercase tracking-wider">Comprar</button>
+</div>
+</div>
+</article>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden bg-surface-container dark:bg-surface-container fixed bottom-0 w-full z-50 border-t border-outline-variant shadow-lg flex justify-around items-center h-20 px-2 pb-safe">
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-all tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-primary-fixed-dim bg-secondary-container/20 rounded-xl p-2 hover:bg-surface-container-high transition-all tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">fitness_center</span>
+<span class="font-label-sm text-label-sm">Artículos</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-all tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">receipt_long</span>
+<span class="font-label-sm text-label-sm">Orders</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-all tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">newspaper</span>
+<span class="font-label-sm text-label-sm">News</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-2 hover:bg-surface-container-high transition-all tap-highlight-none active:scale-90" href="#">
+<span class="material-symbols-outlined mb-1">support_agent</span>
+<span class="font-label-sm text-label-sm">Contact</span>
+</a>
+</nav>
+<!-- Footer (Desktop & Mobile) -->
+<footer class="bg-surface-container-low dark:bg-surface-container-low border-t border-outline-variant mt-section-gap w-full flex flex-col gap-8 px-margin-mobile md:px-margin-desktop py-12 items-center text-center pb-28 md:pb-12">
+<h2 class="text-headline-lg-mobile font-headline-lg-mobile text-primary">KARENT FITNESS</h2>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80 font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80 font-body-md text-body-md" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors opacity-100 hover:opacity-80 font-body-md text-body-md" href="#">Shipping Info</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant">© 2024 KARENT FITNESS. LUXURY PERFORMANCE.</p>
+</footer>
+</body></html>

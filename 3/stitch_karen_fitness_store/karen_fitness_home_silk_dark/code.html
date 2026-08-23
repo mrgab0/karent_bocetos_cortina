@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Karent Fitness - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-tertiary-container": "#452000",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "on-primary-fixed-variant": "#2f2ebe",
+                      "tertiary": "#ffb783",
+                      "text-secondary": "#94a3b8",
+                      "tertiary-container": "#d97721",
+                      "on-primary": "#1000a9",
+                      "primary": "#c0c1ff",
+                      "secondary-container": "#474746",
+                      "outline-variant": "#464554",
+                      "inverse-surface": "#e5e2e1",
+                      "surface-container-high": "#2a2a2a",
+                      "on-error": "#690005",
+                      "surface-container-lowest": "#0e0e0e",
+                      "primary-fixed-dim": "#c0c1ff",
+                      "on-error-container": "#ffdad6",
+                      "tertiary-fixed-dim": "#ffb783",
+                      "on-secondary-fixed": "#1b1b1b",
+                      "inverse-on-surface": "#313030",
+                      "surface": "#131313",
+                      "outline": "#908fa0",
+                      "on-tertiary": "#4f2500",
+                      "inverse-primary": "#494bd6",
+                      "primary-fixed": "#e1e0ff",
+                      "secondary": "#c8c6c5",
+                      "surface-container-highest": "#353534",
+                      "secondary-fixed": "#e5e2e1",
+                      "text-primary": "#f8f9fa",
+                      "on-tertiary-fixed-variant": "#703700",
+                      "surface-highlight": "#2a2a2a",
+                      "on-secondary": "#313030",
+                      "on-primary-fixed": "#07006c",
+                      "shadow-dark": "#0a0a0a",
+                      "on-background": "#e5e2e1",
+                      "tertiary-fixed": "#ffdcc5",
+                      "on-surface-variant": "#c7c4d7",
+                      "surface-container": "#201f1f",
+                      "surface-tint": "#c0c1ff",
+                      "error-container": "#93000a",
+                      "surface-variant": "#353534",
+                      "on-tertiary-fixed": "#301400",
+                      "surface-dim": "#131313",
+                      "on-surface": "#e5e2e1",
+                      "on-primary-container": "#0d0096",
+                      "primary-container": "#8083ff",
+                      "surface-bright": "#393939",
+                      "error": "#ffb4ab",
+                      "on-secondary-fixed-variant": "#474746",
+                      "surface-container-low": "#1c1b1b",
+                      "on-secondary-container": "#b7b5b4",
+                      "background": "#131313",
+                      "shadow-light": "#262626"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter": "16px",
+                      "container-margin": "24px",
+                      "unit": "8px",
+                      "soft-padding": "20px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-sm": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "label-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "body-lg": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-xl": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-md": [
+                              "Plus Jakarta Sans"
+                      ],
+                      "headline-xl-mobile": [
+                              "Plus Jakarta Sans"
+                      ]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": [
+                              "28px",
+                              {
+                                      "lineHeight": "36px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-md": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "headline-xl": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "headline-xl-mobile": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        /* Neomorphic Utilities */
+        .neo-raised {
+            box-shadow: 8px 8px 16px #0a0a0a, -8px -8px 16px #262626;
+        }
+        .neo-pressed {
+            box-shadow: inset 6px 6px 12px #0a0a0a, inset -6px -6px 12px #262626;
+        }
+        .neo-raised-hover:hover {
+            box-shadow: 12px 12px 20px #0a0a0a, -12px -12px 20px #262626;
+            transform: translateY(-2px);
+        }
+        .neo-interactive:active {
+            box-shadow: inset 6px 6px 12px #0a0a0a, inset -6px -6px 12px #262626;
+            transform: translateY(1px);
+        }
+        body {
+            background-color: #131313; /* strictly matching surface */
+            color: #e5e2e1; /* text-primary */
+        }
+    </style>
+</head>
+<body class="bg-surface text-text-primary antialiased min-h-screen flex flex-col pt-16 md:pt-24 pb-20 md:pb-0">
+<!-- TopAppBar (Hidden on md for nav links, visible for brand/actions) -->
+<header class="fixed top-0 w-full z-50 bg-surface drop-shadow-[8px_8px_16px_#0a0a0a] drop-shadow-[-8px_-8px_16px_#262626] transition-all duration-300">
+<div class="flex items-center justify-between px-container-margin h-16 max-w-7xl mx-auto">
+<!-- Leading Action / Mobile Menu -->
+<button class="md:hidden neo-raised rounded-xl p-2 text-tertiary hover:opacity-80 active:neo-pressed transition-all flex items-center justify-center w-10 h-10 bg-surface">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<!-- Brand -->
+<div class="font-headline-md text-headline-md font-bold tracking-widest text-tertiary flex-1 text-center md:text-left flex items-center justify-center md:justify-start gap-4">
+                KARENT FITNESS
+            </div>
+<!-- Desktop Nav (Hidden on Mobile) -->
+<nav class="hidden md:flex gap-8 items-center mr-8">
+<a class="text-tertiary font-label-md text-label-md hover:opacity-80 transition-all font-bold" href="#">Home</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-tertiary transition-all" href="#">Artículos</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-tertiary transition-all" href="#">Orders</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-tertiary transition-all" href="#">News</a>
+<a class="text-on-surface-variant font-label-md text-label-md hover:text-tertiary transition-all" href="#">Contact</a>
+</nav>
+<!-- Trailing Action -->
+<button class="neo-raised rounded-xl p-2 text-tertiary hover:opacity-80 active:neo-pressed transition-all flex items-center justify-center w-10 h-10 bg-surface">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-container-margin md:px-8 mt-8 flex flex-col gap-12">
+
+<!-- Advertising Banner Slider with Countdown -->
+<section class="relative w-full rounded-[24px] neo-raised bg-surface overflow-hidden p-6 flex flex-col md:flex-row items-center gap-6 justify-between border border-[#e9c349]/30 min-h-[280px] md:min-h-[320px]">
+    <div class="w-full flex justify-between items-center relative overflow-hidden h-full" id="slider-container">
+        <!-- Slide 1 -->
+        <div class="slider-item relative w-full flex-shrink-0 flex flex-col md:flex-row items-center gap-6 justify-between transition-opacity duration-500">
+            <div class="flex-1 flex flex-col items-center md:items-start text-center md:text-left gap-2 z-10 relative">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full neo-pressed bg-surface text-primary-fixed-dim font-label-sm text-label-sm">
+                    <span class="material-symbols-outlined text-sm">local_fire_department</span> FLASH SALE
+                </div>
+                <h2 class="font-headline-md text-headline-md text-tertiary">50% OFF en Accesorios Fitness para Mujer</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant">Oferta por tiempo limitado. Usa el código: KAREN50</p>
+            </div>
+              <!-- Background Image and gradient for Slide 1 -->
+              <div class="absolute inset-0 w-full h-full z-0 pointer-events-none">
+                  <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent z-10"></div>
+                  <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Accesorios Fitness Mujer" class="w-full h-full object-cover object-right md:object-center opacity-60 mix-blend-lighten" />
+              </div>
+        </div>
+        <!-- Slide 2 -->
+        <div class="slider-item relative w-full flex-shrink-0 hidden flex flex-col md:flex-row items-center gap-6 justify-between transition-opacity duration-500">
+            <div class="flex-1 flex flex-col items-center md:items-start text-center md:text-left gap-2 z-10 relative">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full neo-pressed bg-surface text-primary-fixed-dim font-label-sm text-label-sm">
+                    <span class="material-symbols-outlined text-sm">bolt</span> NUEVO
+                </div>
+                <h2 class="font-headline-md text-headline-md text-tertiary">Kettlebells Premium Edition</h2>
+                <p class="font-body-md text-body-md text-on-surface-variant">Descubre nuestra nueva línea de oro y obsidiana.</p>
+            </div>
+              <!-- Background Image and gradient for Slide 2 -->
+              <div class="absolute inset-0 w-full h-full z-0 pointer-events-none">
+                  <div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent z-10"></div>
+                  <img src="https://images.unsplash.com/photo-1598971639058-fab3c3109a00?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Kettlebells Premium" class="w-full h-full object-cover object-center opacity-60 mix-blend-lighten" />
+              </div>
+        </div>
+    </div>
+    
+    <div class="flex flex-col items-center gap-2 neo-pressed p-4 rounded-xl bg-surface flex-shrink-0 z-10">
+        <span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Termina en</span>
+        <div class="flex gap-2 font-headline-md text-headline-md text-primary-fixed-dim font-mono" id="countdown">
+            <div class="flex flex-col items-center"><span id="hours">14</span><span class="font-label-sm text-[10px] text-on-surface-variant">HRS</span></div>
+            <span>:</span>
+            <div class="flex flex-col items-center"><span id="minutes">35</span><span class="font-label-sm text-[10px] text-on-surface-variant">MIN</span></div>
+            <span>:</span>
+            <div class="flex flex-col items-center"><span id="seconds">59</span><span class="font-label-sm text-[10px] text-on-surface-variant">SEG</span></div>
+        </div>
+    </div>
+
+    <!-- Dots -->
+    <div class="absolute bottom-2 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+        <div class="w-2 h-2 rounded-full bg-primary-fixed-dim dot-active"></div>
+        <div class="w-2 h-2 rounded-full bg-on-surface-variant dot-inactive"></div>
+    </div>
+    
+    <script>
+        // Simple countdown logic
+        function updateCountdown() {
+            const secEl = document.getElementById('seconds');
+            const minEl = document.getElementById('minutes');
+            let s = parseInt(secEl.innerText);
+            let m = parseInt(minEl.innerText);
+            s--;
+            if (s < 0) {
+                s = 59;
+                m--;
+                minEl.innerText = m.toString().padStart(2, '0');
+            }
+            secEl.innerText = s.toString().padStart(2, '0');
+        }
+        setInterval(updateCountdown, 1000);
+
+        // Slider logic
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slider-item');
+        const dots = document.querySelectorAll('.absolute.bottom-2 > div');
+        setInterval(() => {
+            slides[currentSlide].classList.add('hidden');
+            dots[currentSlide].classList.remove('bg-primary-fixed-dim');
+            dots[currentSlide].classList.add('bg-on-surface-variant');
+            
+            currentSlide = (currentSlide + 1) % slides.length;
+            
+            slides[currentSlide].classList.remove('hidden');
+            dots[currentSlide].classList.remove('bg-on-surface-variant');
+            dots[currentSlide].classList.add('bg-primary-fixed-dim');
+        }, 4000);
+    </script>
+</section>
+
+<!-- Hero Section -->
+<section class="relative w-full rounded-[24px] neo-raised bg-surface overflow-hidden p-6 md:p-12 flex flex-col md:flex-row items-center gap-8 min-h-[500px]">
+<div class="flex-1 flex flex-col justify-center items-center md:items-start text-center md:text-left z-10 space-y-6">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-tertiary drop-shadow-lg">
+                    LUXURY PERFORMANCE
+                </h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+                    Eleva tu entrenamiento al siguiente nivel con equipamiento premium diseñado para resultados excepcionales.
+                </p>
+<button class="mt-4 neo-raised bg-surface text-[#6366f1] font-label-md text-label-md px-8 py-4 rounded-full neo-interactive flex items-center gap-2 group">
+                    COMENZAR ENTRENAMIENTO
+                    <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="flex-1 w-full h-[300px] md:h-full relative rounded-2xl overflow-hidden neo-pressed flex items-center justify-center bg-surface-container-low p-8">
+<img alt="Karent Fitness Golden Logo" class="object-contain w-full h-full drop-shadow-2xl opacity-90" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHMPDQSbTvIKRlnxuH5BtDcQ8YBSqLeRd1z-1ipFJpMkJlUdBwMbEzfAmOm2TAFuJTj-h9C9AhOOi4oDS9aPz1Oig-dFOKVF8UFFiuzFzlPZLkGAu3clcsts_LQ5miq0eNMtCP5Kdn-1gEPi6-QZ09tmQuuDl-CgrsVxRl7qCd4yD3eJ49zJREzw_LDrnWXQ3mpsLzpoGrNgno5WFzT28X3AhiPV8RvgA7lKdRTCDcI6zzGBAnTcMnd4m50Fojk-MPEg"/>
+</div>
+</section>
+<!-- ARTÍCULOS HOT Grid -->
+<section class="flex flex-col gap-6 pt-8">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-md text-headline-md text-text-primary tracking-wide">
+                    ARTÍCULOS HOT
+                </h2>
+<button class="text-tertiary hover:underline font-label-sm text-label-sm flex items-center gap-1">
+                    Ver todos <span class="material-symbols-outlined text-[16px]" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Artículo 1 -->
+<article class="neo-raised bg-surface rounded-[24px] p-6 flex flex-col gap-4 neo-raised-hover transition-all duration-300">
+<div class="w-full h-48 rounded-xl neo-pressed bg-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover opacity-80 mix-blend-lighten" data-alt="A dramatic studio shot of a matte black neomorphic style kettlebell resting on a dark obsidian surface. The lighting is cinematic, highlighting the smooth contours and premium texture of the weight. Subtle, moody under-lighting adds depth to the dark luxury fitness aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCh2AVwiYgrmtWzPyIr8BsN_jVRmjST-Afrhmzmlq8iKPAfUu9K8cajlTxPc22ImUT4Y-7m3e_rQ2kkrKLmOOrjkcqo56K__xu6psr2KWkDCjPYh6IXJXE4OODZAkBU9o1b_AiSVoVi4enzdKoARKBOILcvo2ioxhYezLkXFxEeVIjQxvN4-9KdrV2qUCIFNb7sVrl9PFJA_j5RGtD20WOhPF8O6m38GpebQKFhX_RCmwl7UKhk7R-f"/>
+</div>
+<div class="flex justify-between items-start mt-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Pro Kettlebell 16kg</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Hierro fundido premium</p>
+</div>
+<span class="font-headline-md text-headline-md text-tertiary">$85</span>
+</div>
+<button class="mt-auto w-full neo-raised bg-surface text-text-primary py-3 rounded-lg font-label-md text-label-md neo-interactive flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_cart">shopping_cart</span>
+                        Agregar
+                    </button>
+</article>
+<!-- Artículo 2 -->
+<article class="neo-raised bg-surface rounded-[24px] p-6 flex flex-col gap-4 neo-raised-hover transition-all duration-300">
+<div class="w-full h-48 rounded-xl neo-pressed bg-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover opacity-80 mix-blend-lighten" data-alt="A pair of sleek, modern adjustable dumbbells sitting symmetrically on a dark, brushed metal floor. The environment is a high-end, dimly lit luxury home gym setup. A soft spotlight catches the metallic accents of the weight plates, emphasizing a premium, tactical design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyjsgW35YWMqbvI5rNdpFXB1Y0YdgfnI4QgYTz00P2bv4GYbjIkzsMNm6PTegx9GU0x8siCAeoNy0B_OiDieoHlhKoEkebd3EOQ1_nbPSWOlhN3B13piBoWsH-ZeR2WNHhpgR5_UGN9Wo_nWZL6mtZGk43yCgbXevQfvZ21u2ecXbOfu1U8Ly5IMF7BMrJq1LdQTJBGbK48z5wMY6w5XTt8y9bErSWAI65yWJIlKmVvjj2JTzXyxEI"/>
+</div>
+<div class="flex justify-between items-start mt-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Mancuernas Ajustables</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Set 2x24kg Elite</p>
+</div>
+<span class="font-headline-md text-headline-md text-tertiary">$320</span>
+</div>
+<button class="mt-auto w-full neo-raised bg-surface text-text-primary py-3 rounded-lg font-label-md text-label-md neo-interactive flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_cart">shopping_cart</span>
+                        Agregar
+                    </button>
+</article>
+<!-- Artículo 3 -->
+<article class="neo-raised bg-surface rounded-[24px] p-6 flex flex-col gap-4 neo-raised-hover transition-all duration-300">
+<div class="w-full h-48 rounded-xl neo-pressed bg-surface-container-lowest overflow-hidden">
+<img class="w-full h-full object-cover opacity-80 mix-blend-lighten" data-alt="A high-quality, heavy-duty leather lifting belt displayed elegantly against a dark, textured charcoal background. The heavy stitching and premium metal buckle are in sharp focus, conveying durability and luxury performance. The lighting creates deep shadows, fitting a sophisticated dark-mode fitness brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWq8kJxTIW-0G3cy0oYmPhBMpb_d1wiR2XMctUc9E8fazbibbBwb1m7Gh3Owqxjp4-IImCtdeccXC7hojhPWFg2zh_OjnkF6g-Ol9gV2fO804tsTnJ2kv1iPd1zYYvNbzWsDkJsqy1YrdbaMj4tLKZdGmmNHvOWup3w8Q5_O4Xa1mZ534s7T6TffYv6bvbuzmFhdB9l-LyfNubtCOyDa3GP5MfQHXyP3XxNMqEkb3iAdO2QymIkZj1"/>
+</div>
+<div class="flex justify-between items-start mt-2">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-text-primary">Cinturón de Potencia</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-1">Cuero genuino 10mm</p>
+</div>
+<span class="font-headline-md text-headline-md text-tertiary">$110</span>
+</div>
+<button class="mt-auto w-full neo-raised bg-surface text-text-primary py-3 rounded-lg font-label-md text-label-md neo-interactive flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-[20px]" data-icon="shopping_cart">shopping_cart</span>
+                        Agregar
+                    </button>
+</article>
+</div>
+</section>
+<!-- TESTIMONIOS -->
+<section class="flex flex-col gap-6 pt-8 pb-12">
+<h2 class="font-headline-md text-headline-md text-text-primary tracking-wide text-center">
+                TESTIMONIOS
+            </h2>
+<div class="flex justify-center mb-4">
+<div class="neo-pressed px-6 py-2 rounded-full flex items-center gap-2 bg-surface">
+<span class="text-[#00b67a] font-bold">Trustpilot</span>
+<div class="flex text-[#00b67a]">
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-icon="star_half" data-weight="fill">star_half</span>
+</div>
+<span class="text-on-surface-variant font-label-sm text-label-sm ml-2">4.8 / 5</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Testimonial 1 -->
+<div class="neo-raised bg-surface rounded-[24px] p-8 flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full neo-pressed bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A small, stylized portrait of a fit, athletic individual in a dark gym setting. The lighting is focused and dramatic, highlighting their dedication. The image feels authentic and matches a premium dark-mode aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWVQixZ27Coj821FIRT5h0ufpLppWppyrdqTsu-xG3_feqkKn9fAlDoJs9R4760lTtALzcfPSbf9kffoyCIE3vmwWGgwQgsIaopi8LQpQ5FoPHFh5XLfY_w-uLSfF3w3BiDdl4WSwfoP6uYGzRWqzH-buFzf7C62V8lTxtwUzWeBw8j3GpxYvhDpon75MKlw9clxdgUBzaMYns0DxMQLV0zyBsUmCFiX-QqXqbTx7_aDKfCVHb3N3P"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-text-primary">Carlos M.</h4>
+<div class="flex text-[#00b67a] text-sm mt-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+                        "La calidad de las mancuernas es insuperable. El diseño es increíblemente premium y se sienten muy sólidas. Exactamente lo que necesitaba para mi home gym."
+                    </p>
+</div>
+<!-- Testimonial 2 -->
+<div class="neo-raised bg-surface rounded-[24px] p-8 flex flex-col gap-4">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full neo-pressed bg-surface-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A close-up portrait of a female crossfit athlete in a dimly lit, high-end training facility. She looks focused and strong. The overall tone is moody, athletic, and sophisticated, fitting a luxury fitness brand's review section." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDkfsqnncHuNpBghS7SQ6CxSkHsDw_1TyH-mh8KkgpROGsbiDCppvsKAml1EZx0ur9tEoA-fuINDXREwp1OcKNxj0aO9fSl8jxP0kECVBU0gcXPJa6U-ur6W2O3mtfWe-eIS4KMhWtL1yPSABaG-Qa9jzVfJSINcChm_YxDW-J_89tOaWBfZ1POmdg0omQtdaYERztMbObX8AgEi0MuP969y1hOL2O3Rh7rRRrpKhCjBt9tyUdyoVc"/>
+</div>
+<div>
+<h4 class="font-label-md text-label-md text-text-primary">Laura G.</h4>
+<div class="flex text-[#00b67a] text-sm mt-1">
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+<span class="material-symbols-outlined text-[16px]" data-icon="star" data-weight="fill">star</span>
+</div>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">
+                        "El servicio al cliente de Karent Fitness es de primer nivel. Tuve una duda con mi pedido y la resolvieron al instante. Los artículos valen cada centavo."
+                    </p>
+</div>
+</div>
+</section>
+
+<!-- Instagram Influencer Widget -->
+<section class="col-span-12 w-full mt-12 mb-8 px-4 md:px-0">
+    <div class="rounded-[24px] bg-surface-container overflow-hidden p-6 md:p-8 flex flex-col md:flex-row items-center gap-8 justify-between border border-outline-variant/30 neo-shadow shadow-lg transition-transform duration-300 hover:scale-[1.01]">
+        <div class="flex items-center gap-6">
+            <div class="relative">
+                <img src="../../../assets/ig_1.png" alt="Karen Influencer" class="w-24 h-24 md:w-32 md:h-32 rounded-full object-cover border-4 border-[#e9c349] p-1">
+                <div class="absolute bottom-0 right-0 bg-[#e9c349] text-[#131313] rounded-full p-1 border-2 border-surface">
+                    <span class="material-symbols-outlined text-sm font-bold">verified</span>
+                </div>
+            </div>
+            <div class="flex flex-col text-left">
+                <h3 class="font-headline-md text-headline-md text-on-surface font-bold flex items-center gap-2">
+                    Karent Fitness
+                </h3>
+                <p class="font-body-md text-body-md text-[#e9c349] font-bold">@karentfitness_oficial</p>
+                <p class="text-on-surface-variant text-sm mt-1 max-w-xs hidden md:block">IFBB Pro | Atleta | Coach de Transformación | Fundadora de Karent Fitness Store.</p>
+                <div class="flex gap-4 mt-3 text-sm text-on-surface">
+                    <div class="flex flex-col items-center"><span class="font-bold">1.2k</span> <span class="text-xs text-on-surface-variant">Posts</span></div>
+                    <div class="flex flex-col items-center"><span class="font-bold">850k</span> <span class="text-xs text-on-surface-variant">Seguidores</span></div>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-col gap-3 w-full md:w-auto mt-4 md:mt-0">
+            <button class="bg-gradient-to-r from-[#f09433] via-[#e6683c] to-[#bc1888] text-white font-bold py-3 px-8 rounded-full shadow-md hover:opacity-90 active:scale-95 transition-all flex items-center justify-center gap-2">
+                <span class="material-symbols-outlined">camera_alt</span> Seguir en Instagram
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Video Reviews Widget (Metabolic style) -->
+<section class="col-span-12 w-full mt-4 mb-12 px-4 md:px-0">
+    <div class="flex items-center justify-between mb-6">
+        <h3 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg uppercase tracking-tight text-on-surface">
+            Team Reviews
+        </h3>
+        <a class="font-label-sm text-label-sm text-[#e9c349] font-bold uppercase tracking-widest flex items-center gap-2 hover:opacity-80 transition-colors" href="#">
+            Ver Todos <span class="material-symbols-outlined text-sm">arrow_forward</span>
+        </a>
+    </div>
+    
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <!-- Review 1 -->
+        <div class="relative w-full aspect-[9/16] rounded-2xl overflow-hidden group cursor-pointer neo-shadow shadow-md">
+            <video src="../../../video%20promocional%201.mp4" class="w-full h-full object-cover" autoplay loop muted playsinline></video>
+            
+            <div class="absolute bottom-3 left-3 right-3 bg-white/20 backdrop-blur-md border border-white/30 rounded-xl p-2 flex items-center gap-3 shadow-[0_4px_30px_rgba(0,0,0,0.1)]">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgxXlJtfufNiW-rke5qVkhLVC3zP81bj_EnUPNzDSJwhiD5k0tXXNsGRzuxwTO2l9xzbiSpq6EY9oB53QFA6OSYR9Jgmx3C5OYFAvtEXSbiktbINClkAFC19GeUq9pYVLYsfgt0LoRoyXruX3dlBEOYhTXcvdQX5z8Oj9OJSlyr4ZVOVK8roBUjlkSTq4PBmHbTWKpIhEU7CJ7w1SRlCLhccB_TyFZBXVAN9OlxW4Ea-_aVFzPLoks" class="w-10 h-10 object-cover rounded bg-white" alt="Product">
+                <div class="flex flex-col text-white drop-shadow-md">
+                    <span class="font-bold text-[10px] sm:text-xs truncate w-[80px] sm:w-[100px]">Kettlebell 16kg</span>
+                    <span class="font-bold text-xs sm:text-sm">$120.00</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Review 2 -->
+        <div class="relative w-full aspect-[9/16] rounded-2xl overflow-hidden group cursor-pointer neo-shadow shadow-md">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=400&h=700" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Review 2">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+            <div class="absolute inset-0 flex items-center justify-center opacity-70 group-hover:opacity-100 transition-opacity">
+                <span class="material-symbols-outlined text-white text-[64px] drop-shadow-lg">play_circle</span>
+            </div>
+            
+            <div class="absolute bottom-3 left-3 right-3 bg-white/20 backdrop-blur-md border border-white/30 rounded-xl p-2 flex items-center gap-3 shadow-[0_4px_30px_rgba(0,0,0,0.1)]">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3W5eTnydxP6Fh9YxRvacN4I99zrPmj7b-B9GabPAIyIP0lEwDrpDVsTOzLFotcqz7dAr1FkiWVBQRVXL_eZg7OL7u1XfpN3Q3GiU4EUSxmZBpzcIVrfNqOAsz_iFGrQLj8abe4zib6_7gtvr-GebphGKXVbzYu0e_BmEqU9rw8G-7tmQBbjAoJ4n85L6xFQ8omfaKZDUCyQuYfHFfdO7J11mJ1Rc_L3XSMNHZwOhQVFy491MswX2b" class="w-10 h-10 object-cover rounded bg-white" alt="Product">
+                <div class="flex flex-col text-white drop-shadow-md">
+                    <span class="font-bold text-[10px] sm:text-xs truncate w-[80px] sm:w-[100px]">Mancuernas Pro</span>
+                    <span class="font-bold text-xs sm:text-sm">$450.00</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Review 3 -->
+        <div class="relative w-full aspect-[9/16] rounded-2xl overflow-hidden group cursor-pointer neo-shadow shadow-md hidden md:block">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=400&h=700" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Review 3">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+            <div class="absolute inset-0 flex items-center justify-center opacity-70 group-hover:opacity-100 transition-opacity">
+                <span class="material-symbols-outlined text-white text-[64px] drop-shadow-lg">play_circle</span>
+            </div>
+            
+            <div class="absolute bottom-3 left-3 right-3 bg-white/20 backdrop-blur-md border border-white/30 rounded-xl p-2 flex items-center gap-3 shadow-[0_4px_30px_rgba(0,0,0,0.1)]">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuALtjJHYVGSBXNZvZsza-MHjCsdGoLOE2ooMO6oEwez9G1o0kM2CQyZjydIYNImCvfAV2Ad715XzRSX1SmUQEYaGUeRPSdDwc2-csQXw2CHAS9TeSwTJkAXt74vzvumZRzEzj3DsXUaL9eywm_QYpg94O-3UZ1fz_JQZXGEoyAaGCHKObsK0JxQbqmdCMiYWFCKyuXV1Fp5WlJek__3xYcFpsY9sJkrJMTe4Pj6ga6ybqIxogijSWix" class="w-10 h-10 object-cover rounded bg-white" alt="Product">
+                <div class="flex flex-col text-white drop-shadow-md">
+                    <span class="font-bold text-[10px] sm:text-xs truncate w-[80px] sm:w-[100px]">Cinturón Gold</span>
+                    <span class="font-bold text-xs sm:text-sm">$95.00</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Review 4 -->
+        <div class="relative w-full aspect-[9/16] rounded-2xl overflow-hidden group cursor-pointer neo-shadow shadow-md hidden md:block">
+            <img src="https://images.unsplash.com/photo-1606902965551-dce093cda6e7?auto=format&fit=crop&w=400&h=700" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="Review 4">
+            <div class="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+            <div class="absolute inset-0 flex items-center justify-center opacity-70 group-hover:opacity-100 transition-opacity">
+                <span class="material-symbols-outlined text-white text-[64px] drop-shadow-lg">play_circle</span>
+            </div>
+            
+            <div class="absolute bottom-3 left-3 right-3 bg-white/20 backdrop-blur-md border border-white/30 rounded-xl p-2 flex items-center gap-3 shadow-[0_4px_30px_rgba(0,0,0,0.1)]">
+                <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgxXlJtfufNiW-rke5qVkhLVC3zP81bj_EnUPNzDSJwhiD5k0tXXNsGRzuxwTO2l9xzbiSpq6EY9oB53QFA6OSYR9Jgmx3C5OYFAvtEXSbiktbINClkAFC19GeUq9pYVLYsfgt0LoRoyXruX3dlBEOYhTXcvdQX5z8Oj9OJSlyr4ZVOVK8roBUjlkSTq4PBmHbTWKpIhEU7CJ7w1SRlCLhccB_TyFZBXVAN9OlxW4Ea-_aVFzPLoks" class="w-10 h-10 object-cover rounded bg-white" alt="Product">
+                <div class="flex flex-col text-white drop-shadow-md">
+                    <span class="font-bold text-[10px] sm:text-xs truncate w-[80px] sm:w-[100px]">Set Completo</span>
+                    <span class="font-bold text-xs sm:text-sm">$320.00</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</main>
+<!-- Footer -->
+<footer class="w-full relative bg-surface flex flex-col items-center py-10 px-container-margin gap-4 mb-20 md:mb-0 mt-12 shadow-[inset_6px_6px_12px_#0a0a0a,inset_-6px_-6px_12px_#262626]">
+<div class="font-headline-sm text-headline-sm text-tertiary mb-2 font-bold tracking-wider">
+            KARENT FITNESS
+        </div>
+<div class="flex gap-6">
+<a class="text-on-secondary-container hover:text-tertiary transition-colors duration-200 font-body-md text-body-md" href="#">Privacy Policy</a>
+<a class="text-on-secondary-container hover:text-tertiary transition-colors duration-200 font-body-md text-body-md" href="#">Terms</a>
+<a class="text-on-secondary-container hover:text-tertiary transition-colors duration-200 font-body-md text-body-md" href="#">Shipping Info</a>
+</div>
+<div class="text-on-secondary-container font-body-md text-body-md mt-4 text-sm">
+            © 2024 KARENT FITNESS. All Rights Reserved.
+        </div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 rounded-t-xl bg-surface drop-shadow-[8px_8px_16px_#0a0a0a] drop-shadow-[-8px_-8px_16px_#262626]">
+<div class="flex justify-around items-center h-20 px-gutter w-full">
+<!-- Active Tab: Home -->
+<button class="flex flex-col items-center justify-center text-tertiary shadow-[inset_6px_6px_12px_#0a0a0a,inset_-6px_-6px_12px_#262626] rounded-xl p-2 bg-surface w-16 active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-label-sm text-label-sm">Home</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary-fixed-dim p-2 w-16 hover:text-tertiary-fixed active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="fitness_center">fitness_center</span>
+<span class="font-label-sm text-label-sm">Artículos</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary-fixed-dim p-2 w-16 hover:text-tertiary-fixed active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="receipt_long">receipt_long</span>
+<span class="font-label-sm text-label-sm">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary-fixed-dim p-2 w-16 hover:text-tertiary-fixed active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="newspaper">newspaper</span>
+<span class="font-label-sm text-label-sm">News</span>
+</button>
+<button class="flex flex-col items-center justify-center text-secondary-fixed-dim p-2 w-16 hover:text-tertiary-fixed active:scale-95 transition-transform">
+<span class="material-symbols-outlined mb-1" data-icon="contact_support">contact_support</span>
+<span class="font-label-sm text-label-sm">Contact</span>
+</button>
+</div>
+</nav>
+</body></html>
